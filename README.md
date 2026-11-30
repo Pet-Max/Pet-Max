@@ -20,7 +20,7 @@
 
 <!-- DAILY-QUOTE:START -->
 
-<kbd>2026-11-29</kbd>
+<kbd>2026-11-30</kbd>
 
-- 世上无难事，只怕有心人。—— 《西游记》
+- Programs must be written for people to read, and only incidentally for machines to execute. — Harold Abelson
 <!-- DAILY-QUOTE:END -->

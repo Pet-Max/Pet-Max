@@ -20,7 +20,7 @@
 
 <!-- DAILY-QUOTE:START -->
 
-<kbd>2026-12-01</kbd>
+<kbd>2026-12-02</kbd>
 
-- Talk is cheap. Show me the code. — Linus Torvalds
+- Stay hungry, stay foolish. — Steve Jobs
 <!-- DAILY-QUOTE:END -->

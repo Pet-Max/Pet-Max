@@ -20,7 +20,7 @@
 
 <!-- DAILY-QUOTE:START -->
 
-<kbd>2026-12-03</kbd>
+<kbd>2026-12-04</kbd>
 
-- Programs must be written for people to read, and only incidentally for machines to execute. — Harold Abelson
+- 你的时间有限，所以不要浪费时间去过别人的生活。—— 史蒂夫·乔布斯
 <!-- DAILY-QUOTE:END -->

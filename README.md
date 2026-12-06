@@ -20,7 +20,7 @@
 
 <!-- DAILY-QUOTE:START -->
 
-<kbd>2026-12-05</kbd>
+<kbd>2026-12-06</kbd>
 
-- Programs must be written for people to read, and only incidentally for machines to execute. — Harold Abelson
+- 路漫漫其修远兮，吾将上下而求索。—— 屈原《离骚》
 <!-- DAILY-QUOTE:END -->

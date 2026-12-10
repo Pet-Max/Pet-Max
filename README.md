@@ -20,7 +20,7 @@
 
 <!-- DAILY-QUOTE:START -->
 
-<kbd>2026-12-09</kbd>
+<kbd>2026-12-10</kbd>
 
-- 天行健，君子以自强不息。—— 《周易》
+- The best way to predict the future is to invent it. — Alan Kay
 <!-- DAILY-QUOTE:END -->

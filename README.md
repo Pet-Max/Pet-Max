@@ -20,7 +20,7 @@
 
 <!-- DAILY-QUOTE:START -->
 
-<kbd>2026-12-15</kbd>
+<kbd>2026-12-16</kbd>
 
-- Talk is cheap. Show me the code. — Linus Torvalds
+- 山高路远，看世界，也找自己。
 <!-- DAILY-QUOTE:END -->

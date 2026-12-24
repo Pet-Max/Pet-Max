@@ -20,7 +20,7 @@
 
 <!-- DAILY-QUOTE:START -->
 
-<kbd>2026-12-23</kbd>
+<kbd>2026-12-24</kbd>
 
-- 你的时间有限，所以不要浪费时间去过别人的生活。—— 史蒂夫·乔布斯
+- Talk is cheap. Show me the code. — Linus Torvalds
 <!-- DAILY-QUOTE:END -->

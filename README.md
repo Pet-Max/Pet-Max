@@ -20,7 +20,7 @@
 
 <!-- DAILY-QUOTE:START -->
 
-<kbd>2026-12-24</kbd>
+<kbd>2026-12-25</kbd>
 
-- Talk is cheap. Show me the code. — Linus Torvalds
+- 不积跬步，无以至千里；不积小流，无以成江海。—— 荀子《劝学》
 <!-- DAILY-QUOTE:END -->

@@ -20,7 +20,7 @@
 
 <!-- DAILY-QUOTE:START -->
 
-<kbd>2026-12-26</kbd>
+<kbd>2026-12-27</kbd>
 
-- 山高路远，看世界，也找自己。
+- Programs must be written for people to read, and only incidentally for machines to execute. — Harold Abelson
 <!-- DAILY-QUOTE:END -->

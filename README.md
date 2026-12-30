@@ -20,7 +20,7 @@
 
 <!-- DAILY-QUOTE:START -->
 
-<kbd>2026-12-29</kbd>
+<kbd>2026-12-30</kbd>
 
 - 会当凌绝顶，一览众山小。—— 杜甫《望岳》
 <!-- DAILY-QUOTE:END -->
